@@ -65,9 +65,16 @@ async def test_api_logging_uses_otel(
     resp = await api_client.get("/")
     assert resp.is_success
 
-    api_logs = (docker_logs("fastapi", since=timestamp)).split("\n")
+    def get_api_logs() -> list[dict[str, Any]]:
+        logs = docker_logs("fastapi", since=timestamp)
+
+        return [
+            e for e in map(json.loads, filter(None, logs.split("\n"))) if "logger" in e
+        ]
+
+    api_logs = get_api_logs()
     assert len(api_logs) == 1
-    entry = json.loads(api_logs[0])
+    entry = api_logs[0]
 
     assert "trace_id" in entry
     assert "span_id" in entry

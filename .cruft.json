@@ -1,6 +1,6 @@
 {
   "template": "git@github.com:mathieu-lemay/python-project-template.git",
-  "commit": "8e04e6ae737da4c1e6a1c1b5f179a6eb97df985a",
+  "commit": "95c06864bd0bb558f339375af0e69420f615f606",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -11,7 +11,7 @@
       "license": "MIT",
       "pydantic": true,
       "_template": "git@github.com:mathieu-lemay/python-project-template.git",
-      "_commit": "8e04e6ae737da4c1e6a1c1b5f179a6eb97df985a"
+      "_commit": "95c06864bd0bb558f339375af0e69420f615f606"
     }
   },
   "directory": null
