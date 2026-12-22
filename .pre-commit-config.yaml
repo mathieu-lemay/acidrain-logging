@@ -10,18 +10,18 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/tombi-toml/tombi-pre-commit
-    rev: "v1.7.1"
+    rev: "v1.12.0"
     hooks:
       - id: tombi-format
       - id: tombi-lint
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: "0.12.22"
+    rev: "0.13.15"
     hooks:
       - id: uv-lock
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: "v0.16.10"
+    rev: "v0.17.7"
     hooks:
       - id: ruff-format
       - id: ruff-check
